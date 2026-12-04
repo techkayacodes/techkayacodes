@@ -8,17 +8,19 @@ Open-source developer & contributor building developer productivity utilities, *
 
 ### 🌍 Selected External Open-Source Contributions
 
-Active contributor across **60+ public OSI-licensed repositories** (bug fixes, CLI & API features, accessibility improvements, and unit tests):
+Active contributor across **65+ public OSI-licensed repositories** (bug fixes, CLI & API features, accessibility improvements, and unit tests):
 
 | Repository | License | Merged PRs & Highlights |
 | :--- | :--- | :--- |
 | **[jeremyckahn/chitchatter](https://github.com/jeremyckahn/chitchatter)** | GPL-2.0 | [#688](https://github.com/jeremyckahn/chitchatter/pull/688) — Compare file-transfer magnet URIs by canonical infohash across offer checks |
+| **[Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit)** | MIT | [#1264](https://github.com/Cygnux-Labs/Tracekit/pull/1264) — Fix tracing edge-case & regression tests |
+| **[brekkylab/backlot](https://github.com/brekkylab/backlot)** | Apache-2.0 | [#1671](https://github.com/brekkylab/backlot/pull/1671) — Match real Atlassian Confluence API fidelity |
 | **[prapaa-ai/agav](https://github.com/prapaa-ai/agav)** | Apache-2.0 | [#1058](https://github.com/prapaa-ai/agav/pull/1058), [#1057](https://github.com/prapaa-ai/agav/pull/1057), [#1055](https://github.com/prapaa-ai/agav/pull/1055), [#1014](https://github.com/prapaa-ai/agav/pull/1014) — GitHub tool pagination limits, `/skills info` status, Windows path grouping, Vitest config detection |
 | **[PureCutCNC/purecutcnc](https://github.com/PureCutCNC/purecutcnc)** | Apache-2.0 | [#1299](https://github.com/PureCutCNC/purecutcnc/pull/1299), [#1298](https://github.com/PureCutCNC/purecutcnc/pull/1298) — Project-unit drilling clearance conversion & trochoidal minimum cut width warning rounding |
+| **[unicef/adt-studio](https://github.com/unicef/adt-studio)** | AGPL-3.0 | [#1235](https://github.com/unicef/adt-studio/pull/1235) — Accessibility & frontend bug fix |
 | **[TanbirRamim/open-source-radar](https://github.com/TanbirRamim/open-source-radar)** | MIT | [#678](https://github.com/TanbirRamim/open-source-radar/pull/678), [#677](https://github.com/TanbirRamim/open-source-radar/pull/677) — RSS feed title shortcode cleanup & GSoC organization linking |
+| **[cubrid-lab/pycubrid](https://github.com/cubrid-lab/pycubrid)** | MIT | [#1374](https://github.com/cubrid-lab/pycubrid/pull/1374) — Python DB-API driver fix & tests |
 | **[laaielichter/Gulliver](https://github.com/laaielichter/Gulliver)** & **[AgentHaven](https://github.com/laaielichter/AgentHaven)** | MIT | [Gulliver#265](https://github.com/laaielichter/Gulliver/pull/265), [AgentHaven#301](https://github.com/laaielichter/AgentHaven/pull/301), [#296](https://github.com/laaielichter/AgentHaven/pull/296), [#291](https://github.com/laaielichter/AgentHaven/pull/291) — CLI error handling & workboard command syntax hints |
-| **[TanbirRamim/vibereel](https://github.com/TanbirRamim/vibereel)** | MIT | [#38](https://github.com/TanbirRamim/vibereel/pull/38) — Add `--tokens fresh\|all` CLI option to include cache-read tokens |
-| **[thomaslrw/breachflag](https://github.com/thomaslrw/breachflag)** | MIT | [#96](https://github.com/thomaslrw/breachflag/pull/96), [#77](https://github.com/thomaslrw/breachflag/pull/77), [#112](https://github.com/thomaslrw/breachflag/pull/112), [#111](https://github.com/thomaslrw/breachflag/pull/111) — Security scanner embed/widget detectors & check guides |
 | **[gadshushan3030/pacebeep](https://github.com/gadshushan3030/pacebeep)** | MIT | [#82](https://github.com/gadshushan3030/pacebeep/pull/82), [#81](https://github.com/gadshushan3030/pacebeep/pull/81), [#79](https://github.com/gadshushan3030/pacebeep/pull/79), [#78](https://github.com/gadshushan3030/pacebeep/pull/78), [#74](https://github.com/gadshushan3030/pacebeep/pull/74) — iOS VoiceOver accessibility, configurable timezone, workout notes, OAuth MCP resource URL |
 
 ---
