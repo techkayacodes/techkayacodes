@@ -1,17 +1,18 @@
 # Kemal Codes (@techkayacodes)
 
-Open-source software engineer & contributor building developer productivity utilities, **Claude Code** & **Model Context Protocol (MCP)** tooling, cross-platform keystroke overlays, and Web Audio mechanical keyboard libraries. Available for remote freelance contracts, paid OSS bounties, and engineering/security-hardening sprints.
+Open-source software & DevOps-focused engineer building developer productivity utilities, **Cloud/IaC/CI-CD** & **Observability** contributions, **Claude Code** & **Model Context Protocol (MCP)** tooling, cross-platform keystroke overlays, and Web Audio mechanical keyboard libraries. Co-maintainer on [`agentest`](https://github.com/srpadmanabhuni/agentest). Available for remote freelance contracts, paid OSS bounties, and engineering/security-hardening sprints.
 
-🌐 **Website:** [keyboardcheat.codes](https://keyboardcheat.codes) · 📦 **npm:** [`mech-switch-synth`](https://www.npmjs.com/package/mech-switch-synth) · 🔎 **Merged External PRs:** [176 merged (167 strictly OSI)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Atechkayacodes+-user%3Atechkayacodes+is%3Apublic)
+🌐 **Website:** [keyboardcheat.codes](https://keyboardcheat.codes) · 📦 **npm:** [`mech-switch-synth`](https://www.npmjs.com/package/mech-switch-synth) · 🔎 **Merged External PRs:** [177 merged (168 strictly OSI)](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Atechkayacodes+-user%3Atechkayacodes+is%3Apublic)
 
 ---
 
-### 📊 Verified Open-Source Snapshot *(updated Dec 13, 2026)*
+### 📊 Verified Open-Source Snapshot *(updated Dec 14, 2026)*
 
-- **176 merged external public PRs** across **98 unique repositories** ([live GitHub search](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Atechkayacodes+-user%3Atechkayacodes+is%3Apublic))
-- **167 strictly OSI-licensed merged PRs** across **89 OSI repositories** (MIT, MIT-0, Apache-2.0, GPL/AGPL, BSD, ISC, MPL-2.0)
-- **Primary Stack:** **Python** (`87` PRs / `43` repos) · **TypeScript** (`69` PRs / `39` repos) · **JavaScript** (`19` PRs / `15` repos)
-- **Focus Areas:** Real-API parity, CLI/SDK reliability, MCP servers, async/static/mutation analysis, security hardening, accessibility, and browser/unit test suites
+- **177 merged external public PRs** across **99 unique repositories** ([live GitHub search](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Atechkayacodes+-user%3Atechkayacodes+is%3Apublic))
+- **168 strictly OSI-licensed merged PRs** across **90 OSI repositories** (MIT, MIT-0, Apache-2.0, GPL/AGPL, BSD, ISC, MPL-2.0)
+- **Primary Stack:** **Python** (`87` PRs / `43` repos) · **TypeScript** (`69` PRs / `39` repos) · **JavaScript** (`19` PRs / `15` repos) · **PowerShell** (`1` PR / `1` repo)
+- **Focus Areas:** DevOps/Cloud/IaC & CI-CD (`Terraform`, `OpenTofu`, `Kubernetes`, `Prometheus`, `OpenTelemetry`, `GitHub Actions`), real-API parity, CLI/SDK reliability, MCP servers, async/static/mutation analysis, security hardening, and browser/unit test suites
+- **Maintainership:** Co-maintainer on [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) (standards rules & OpenTelemetry compatibility matrix)
 
 ---
 
@@ -21,6 +22,7 @@ Open-source software engineer & contributor building developer productivity util
 
 | Repository | License | Merged PRs & Highlights |
 | :--- | :--- | :--- |
+| **[ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil)** | MIT | [#5320](https://github.com/ChrisTitusTech/winutil/pull/5320) — Re-added WinDirStat to the Windows Install catalog with 48×48 icon & WPF catalog validation *(34k+★)* |
 | **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)** | MIT | [#36](https://github.com/erkamyaman/unslop-anything/pull/36) — Detect Tailwind colored and arbitrary glow shadows |
 | **[Nano-Collective/nanocoder](https://github.com/Nano-Collective/nanocoder)** | Open | [#2391](https://github.com/Nano-Collective/nanocoder/pull/2391) — Record auto-compacted and malformed-retry model calls in `/usage` and `/stats` |
 | **[jeremyckahn/chitchatter](https://github.com/jeremyckahn/chitchatter)** | GPL-2.0 | [#704](https://github.com/jeremyckahn/chitchatter/pull/704), [#688](https://github.com/jeremyckahn/chitchatter/pull/688) — Download-origin tracking across file offers/inline media & canonical infohash magnet URI comparison |
@@ -38,7 +40,7 @@ Open-source software engineer & contributor building developer productivity util
 | **[FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens)** | MIT | [#331](https://github.com/FROWNINGdev/orm-lens/pull/331) — Recognize `django-solo`, `django-tree-queries`, and `django-treebeard` model bases |
 | **[escoffier-labs/brigadestack](https://github.com/escoffier-labs/brigadestack)** | MIT | [#3315](https://github.com/escoffier-labs/brigadestack/pull/3315) — Reject negative `--limit` in center readiness listings with exit code 2 |
 | **[unicef/adt-studio](https://github.com/unicef/adt-studio)** | AGPL-3.0 | [#1235](https://github.com/unicef/adt-studio/pull/1235) — Accessibility & frontend pipeline cleanup |
-| **[srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)** | Apache-2.0 | **3 merged PRs** ([#757](https://github.com/srpadmanabhuni/agentest/pull/757), [#743](https://github.com/srpadmanabhuni/agentest/pull/743), [#715](https://github.com/srpadmanabhuni/agentest/pull/715)) — Structured earlier tool-result recipients in `T4-003`, `unavailable` failure-disclosure rules, `T1-016` soft-delete vs hard-purge traces *(credited in [#726](https://github.com/srpadmanabhuni/agentest/pull/726))* |
+| **[srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)** | Apache-2.0 | **3 merged PRs + Co-Maintainer** ([#757](https://github.com/srpadmanabhuni/agentest/pull/757), [#743](https://github.com/srpadmanabhuni/agentest/pull/743), [#715](https://github.com/srpadmanabhuni/agentest/pull/715), Casebook [#853](https://github.com/srpadmanabhuni/agentest/issues/853)) — Structured earlier tool-result recipients in `T4-003`, `unavailable` failure-disclosure rules, `T1-016` soft-delete vs hard-purge traces *(credited in [#726](https://github.com/srpadmanabhuni/agentest/pull/726))* |
 | **[FranciscoJBrito/WizardJS](https://github.com/FranciscoJBrito/WizardJS)** | MIT | **3 merged PRs** ([#51](https://github.com/FranciscoJBrito/WizardJS/pull/51), [#49](https://github.com/FranciscoJBrito/WizardJS/pull/49), [#42](https://github.com/FranciscoJBrito/WizardJS/pull/42)) — Electron Help menu links, renderer-to-main i18n locale sync, dev-only i18next debug logging |
 | **[TanbirRamim/open-source-radar](https://github.com/TanbirRamim/open-source-radar)** | MIT | [#678](https://github.com/TanbirRamim/open-source-radar/pull/678), [#677](https://github.com/TanbirRamim/open-source-radar/pull/677) — RSS feed title shortcode cleanup & GSoC organization linking |
 | **[cubrid-lab/cubrid-mcp-server](https://github.com/cubrid-lab/cubrid-mcp-server)** & **[pycubrid](https://github.com/cubrid-lab/pycubrid)** | MIT | [cubrid-mcp-server#589](https://github.com/cubrid-lab/cubrid-mcp-server/pull/589), [pycubrid#1374](https://github.com/cubrid-lab/pycubrid/pull/1374) — XML DTD/entity hardening in JUnit summaries & DB-API driver fixes |
@@ -68,6 +70,17 @@ Open-source software engineer & contributor building developer productivity util
 | **[Kuzi-DEV/Tokio-ai](https://github.com/Kuzi-DEV/Tokio-ai)** | MIT | [#27](https://github.com/Kuzi-DEV/Tokio-ai/pull/27), [#24](https://github.com/Kuzi-DEV/Tokio-ai/pull/24) — Plain-English quantitative statistics glossary (DOI-verified) & docs |
 | **[priompt/python-sdk](https://github.com/priompt/python-sdk)** & **[yacbln/filesonar](https://github.com/yacbln/filesonar)** | Apache-2.0 / MIT | [priompt#35](https://github.com/priompt/python-sdk/pull/35), [#34](https://github.com/priompt/python-sdk/pull/34) (LRU/TTL cache & `publish()`); [filesonar#29](https://github.com/yacbln/filesonar/pull/29), [#20](https://github.com/yacbln/filesonar/pull/20) (`.ipynb` extraction & Drive sync tests) |
 | **More Recent Merges & Credited Adoptions** | MIT / Apache-2.0 | [agent-airlock#642](https://github.com/sattyamjjain/agent-airlock/pull/642) (AWS Strands Agents example), [fastify6-check#6](https://github.com/jesusborobia3/fastify6-check/pull/6) (`peerDependencies.fastify` fallback), [deckstream#146](https://github.com/hffgzktbcc-blip/deckstream/pull/146) (`parallel_unzip.py` CLI validation), [trending#12](https://github.com/mitchellfarley/trending/pull/12) (fork-growth API), [stellariq-data#28](https://github.com/StellarIQLabs/stellariq-data/pull/28) (live pub/sub), [open-anatomy#53](https://github.com/Opening-Science/open-anatomy/pull/53), [claude-gh-guard#10](https://github.com/seuthootDev/claude-gh-guard/pull/10), [mutinybim#757](https://github.com/permitzip/mutinybim/pull/757) *(co-authored via `#769`)*, [OpenWick#15](https://github.com/openwickhq/OpenWick/pull/15), [#12](https://github.com/openwickhq/OpenWick/pull/12) & [#11](https://github.com/openwickhq/OpenWick/pull/11) *(adopted upstream in `a0a2b56`, `c2fc12e` & `526c08f`)* |
+
+#### Active DevOps, Cloud & Infrastructure PRs *(In Review)*
+
+| Repository | Stack & Domain | Open PR |
+| :--- | :--- | :--- |
+| **[mattrobinsonsre/terrapod](https://github.com/mattrobinsonsre/terrapod)** | Terraform / OpenTofu / Pulumi / Ansible / OPA GitOps (MPL-2.0) | [#2800](https://github.com/mattrobinsonsre/terrapod/pull/2800) — Persist auto-merge outcome/reason on `PRSession` (Alembic migration) & surface on PR status comments |
+| **[dstackai/dstack](https://github.com/dstackai/dstack)** | Cloud / Kubernetes / GPU VM Orchestration (MPL-2.0 · 2.3k★) | [#4643](https://github.com/dstackai/dstack/pull/4643) — Classify delayed JarvisLabs capacity failures as `NoCapacityError` for `no-capacity` retries |
+| **[rknightion/meraki-dashboard-exporter](https://github.com/rknightion/meraki-dashboard-exporter)** | Prometheus Exporter & OpenTelemetry Network Monitoring (Apache-2.0) | [#1295](https://github.com/rknightion/meraki-dashboard-exporter/pull/1295) — Check structured HTTP status before caching 404 no-repeaters in mesh collector |
+| **[Siddhant-K-code/agent-trace](https://github.com/Siddhant-K-code/agent-trace)** | CI/CD & GitHub Actions Verification (MIT) | [#751](https://github.com/Siddhant-K-code/agent-trace/pull/751) — Annotate checks and commit statuses completed after PR `merged_at` |
+| **[brekkylab/backlot](https://github.com/brekkylab/backlot)** | Real-API Parity Mock Infrastructure (Apache-2.0) | [#1880](https://github.com/brekkylab/backlot/pull/1880) — Implement Confluence space `expand=homepage` & `_expandable` ordering |
+| **[himanshu5trpth/test-the-tests](https://github.com/himanshu5trpth/test-the-tests)** | Mutation Testing & CI Quality Gates (MIT) | [#10](https://github.com/himanshu5trpth/test-the-tests/pull/10) — Stdlib `ttt import` adapters for `mutmut` v2/v3 & `cosmic-ray` SQLite caches |
 
 ---
 
